@@ -90,6 +90,25 @@ motto:       "Zayıf noktayı saldırgandan önce bul."
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=YasuoBey32&bg_color=0d1117&color=00FF9C&line=00FF9C&point=FF1744&area=true&hide_border=true" width="95%" />
 </div>
 
+## 🐍 Katkı haritası
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/YasuoBey32/YasuoBey32/output/snake-dark.svg" alt="katkı yılanı" width="95%" />
+</div>
+
+## 🔐 Çalışma prensipleri
+
+- **Yetki önce gelir:** her test yazılı izin ve net kapsamla yapılır.
+- **Metodoloji:** keşif → tarama → zafiyet analizi → doğrulama → raporlama.
+- **Sorumlu ifşa:** bulunan açıklar önce sahibine, çözüm önerisiyle bildirilir.
+- **İz bırakmamak profesyonelliktir:** test ortamı her zaman eski haline döndürülür.
+
+## 📝 Son yazılar
+
+- [Kali Linux ile Etik Sızma Testi: Görünmezlik, Disiplin ve Metodoloji](https://www.yusufalper.com.tr/blog/kali-linux-ile-etik-sizma-testi-metodolojisi)
+- [Silikon ve Frekans: ESP32-S3 ve CC1101 ile Sub-GHz Dünyası](https://www.yusufalper.com.tr/blog/sub-ghz-rf-dunyasi-esp32-s3-ve-cc1101)
+- [Python, Java, Kotlin ve Ötesi: Dokuz Dilde Bir Yazılım Yolculuğu](https://www.yusufalper.com.tr/blog/python-java-kotlin-yazilim-yolculugu)
+
 ## 📡 İletişim kanalı
 
 <p>
