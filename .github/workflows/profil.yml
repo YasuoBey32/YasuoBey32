@@ -26,7 +26,7 @@ jobs:
       - name: Telemetri kartları (kendi üretimimiz, harici servis yok)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 .github/scripts/telemetri.py "${{ github.repository_owner }}" dist
+        run: sudo -E python3 .github/scripts/telemetri.py "${{ github.repository_owner }}" dist
 
       - name: output dalına yayınla
         uses: crazy-max/ghaction-github-pages@v4
