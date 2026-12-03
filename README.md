@@ -1,93 +1,109 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=00FF9C&center=true&vCenter=true&width=620&lines=root%40alper%3A~%23+whoami;Yusuf+Alper+%7C+ALPER;Offensive+Security+%26+Pentest;RF+%2F+Sub-GHz+Hardware+R%26D;OSINT+%E2%80%A2+Wireless+%E2%80%A2+Embedded" alt="typing" />
+<img src="./assets/banner.svg" alt="ALPER — Offensive Security Operator" width="100%" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=00FF9C&center=true&vCenter=true&width=700&lines=%5B*%5D+Hedef+kapsam%C4%B1+do%C4%9Fruland%C4%B1...;%5B*%5D+Ke%C5%9Fif+%E2%86%92+tarama+%E2%86%92+zafiyet+analizi...;%5B%2B%5D+Bulgu+raporland%C4%B1.+Sistem+g%C3%BCvende.;%5B!%5D+Yaln%C4%B1zca+yetkili+operasyonlar." alt="typing" />
 
 <p>
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pentest-Authorized_Only-FF1744?style=for-the-badge&logo=hackthebox&logoColor=white" />
-  <img src="https://img.shields.io/badge/RF-Sub--GHz_%7C_2.4GHz-00FF9C?style=for-the-badge&logo=espressif&logoColor=black" />
+  <img src="https://img.shields.io/badge/OPERATOR-ONLINE-00FF9C?style=for-the-badge&labelColor=030405" />
+  <img src="https://img.shields.io/badge/Kali_Linux-030405?style=for-the-badge&logo=kalilinux&logoColor=557C94" />
+  <img src="https://img.shields.io/badge/Pentest-Authorized_Only-FF1744?style=for-the-badge&logo=hackthebox&logoColor=white&labelColor=030405" />
+  <img src="https://img.shields.io/badge/RF-Sub--GHz_%7C_2.4GHz-030405?style=for-the-badge&logo=espressif&logoColor=00FF9C" />
 </p>
-
-<img src="https://komarev.com/ghpvc/?username=YasuoBey32&color=00ff9c&style=flat-square&label=PROFIL+ZIYARETI" />
 
 </div>
 
 ---
 
 ```bash
-root@alper:~# cat /etc/profile.d/yusuf.conf
+root@alper:~# cat /classified/dossier.txt
 ```
 
 ```yaml
-operator:    Yusuf Alper  // ALPER
-origin:      Bursa, TR
-since:       2017
-focus:
-  - Offensive security · yetkili sızma testi · ağ zafiyet analizi
-  - Sistem sıkılaştırma (hardening) · OSINT
-  - RF / Sub-GHz Ar-Ge · ESP32-S3 + CC1101 · yönlü anten tasarımı
-  - Gömülü yazılım · özel firmware
-education:   Afyon Kocatepe Üniv. · Uluslararası Ticaret ve Finansman
-certs:       30 resmi sertifika (e-Devlet doğrulamalı)
-lang:        [tr: native, en: B1]
-motto:       "Zayıf noktayı saldırgandan önce bul."
+# ─────────────────────────────────────────────────────────
+#  DOSYA #032 · SINIFLANDIRMA: GİZLİ
+# ─────────────────────────────────────────────────────────
+kod_adi:      ALPER
+operator:     Yusuf Alper
+konum:        Bursa, TR
+aktif_since:  2017
+uzmanlik:
+  - offensive_security:  yetkili sızma testi · ağ zafiyet analizi
+  - hardening:           sistem sıkılaştırma · güvenli yapılandırma
+  - osint:               açık kaynak istihbarat · gerçek zamanlı panel
+  - rf_lab:              ESP32-S3 + CC1101 Sub-GHz · yönlü anten tasarımı
+  - embedded:            gömülü yazılım · özel firmware
+egitim:       Afyon Kocatepe Üniv. · Uluslararası Ticaret ve Finansman
+sertifika:    30 resmi sertifika (e-Devlet doğrulamalı)
+dil:          [tr: native, en: B1]
+yetki:        authorized-ops-only
 ```
 
 ## ⚔️ Arsenal
 
 <p>
-  <img src="https://img.shields.io/badge/Nmap-0E83CD?style=flat-square&logo=gnometerminal&logoColor=white" />
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" />
-  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=flat-square&logo=metasploit&logoColor=white" />
-  <img src="https://img.shields.io/badge/Aircrack--ng-000000?style=flat-square&logo=wifi&logoColor=00FF9C" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Kali-0d1117?style=flat-square&logo=kalilinux&logoColor=557C94" />
+  <img src="https://img.shields.io/badge/Nmap-0d1117?style=flat-square&logo=gnometerminal&logoColor=00FF9C" />
+  <img src="https://img.shields.io/badge/Wireshark-0d1117?style=flat-square&logo=wireshark&logoColor=1679A7" />
+  <img src="https://img.shields.io/badge/Burp_Suite-0d1117?style=flat-square&logo=burpsuite&logoColor=FF6633" />
+  <img src="https://img.shields.io/badge/Metasploit-0d1117?style=flat-square&logo=metasploit&logoColor=2596CD" />
+  <img src="https://img.shields.io/badge/Aircrack--ng-0d1117?style=flat-square&logo=wifi&logoColor=00FF9C" />
+  <img src="https://img.shields.io/badge/Hashcat-0d1117?style=flat-square&logo=keepassxc&logoColor=FF1744" />
+  <img src="https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=2496ED" />
+  <img src="https://img.shields.io/badge/Linux-0d1117?style=flat-square&logo=linux&logoColor=FCC624" />
 </p>
 
-**Donanım & RF**
+**// donanım & rf**
 
 <p>
-  <img src="https://img.shields.io/badge/ESP32--S3-E7352C?style=flat-square&logo=espressif&logoColor=white" />
-  <img src="https://img.shields.io/badge/CC1101_Sub--GHz-111111?style=flat-square&logo=radiopublic&logoColor=00FF9C" />
-  <img src="https://img.shields.io/badge/Bruce_Firmware-6A1B9A?style=flat-square" />
-  <img src="https://img.shields.io/badge/ESP--IDF-E7352C?style=flat-square&logo=espressif&logoColor=white" />
-  <img src="https://img.shields.io/badge/PlatformIO-F5822A?style=flat-square&logo=platformio&logoColor=white" />
-  <img src="https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white" />
+  <img src="https://img.shields.io/badge/ESP32--S3-0d1117?style=flat-square&logo=espressif&logoColor=E7352C" />
+  <img src="https://img.shields.io/badge/CC1101_Sub--GHz-0d1117?style=flat-square&logo=radiopublic&logoColor=00FF9C" />
+  <img src="https://img.shields.io/badge/Bruce_Firmware-0d1117?style=flat-square&logoColor=white" />
+  <img src="https://img.shields.io/badge/ESP--IDF-0d1117?style=flat-square&logo=espressif&logoColor=E7352C" />
+  <img src="https://img.shields.io/badge/PlatformIO-0d1117?style=flat-square&logo=platformio&logoColor=F5822A" />
+  <img src="https://img.shields.io/badge/Arduino-0d1117?style=flat-square&logo=arduino&logoColor=00878F" />
 </p>
 
-**Diller**
+**// diller**
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%2FC++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=3776AB" />
+  <img src="https://img.shields.io/badge/C%2FC++-0d1117?style=flat-square&logo=cplusplus&logoColor=00599C" />
+  <img src="https://img.shields.io/badge/Bash-0d1117?style=flat-square&logo=gnubash&logoColor=4EAA25" />
+  <img src="https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=3178C6" />
+  <img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=F7DF1E" />
+  <img src="https://img.shields.io/badge/PHP-0d1117?style=flat-square&logo=php&logoColor=777BB4" />
+  <img src="https://img.shields.io/badge/Java-0d1117?style=flat-square&logo=openjdk&logoColor=ED8B00" />
+  <img src="https://img.shields.io/badge/Kotlin-0d1117?style=flat-square&logo=kotlin&logoColor=7F52FF" />
+  <img src="https://img.shields.io/badge/SQL-0d1117?style=flat-square&logo=mysql&logoColor=4479A1" />
 </p>
 
 ## 🛰️ Operasyonlar
 
-| Proje | Alan | Açıklama |
-|-------|------|----------|
-| [**ALPER**](https://github.com/YasuoBey32/alper) | `OSINT` | Gerçek zamanlı küresel istihbarat paneli: canlı uçaklar, radar, hava radarı, 17.000+ CCTV. |
-| [**Alpergeddon**](https://github.com/YasuoBey32/alpergeddon) | `Wireless` | airgeddon tabanlı, Türkçe kablosuz ağ güvenlik denetim aracı. |
-| [**OpenCV Dersleri**](https://github.com/YasuoBey32/OpenCV-Bilgisayarli-Goru-Dersleri) | `Vision` | Kamera, ROI, filigran, video, yüz algılama ve renk takibi. |
-| [**Alper AI**](https://github.com/YasuoBey32/alper-apps) | `AI` | Alper AI uygulamaları, indirmeler ve güncellemeler. |
+```bash
+root@alper:~# ls -la /ops/ --sort=priority
+```
 
-**RF Laboratuvarı** · ESP32-S3 + CC1101 Sub-GHz analiz platformu · ESP32-S3 USB dongle güvenlik aracı · 2.4 GHz 16 elemanlı Yagi anten → [yusufalper.com.tr/projeler](https://www.yusufalper.com.tr/projeler)
+| Operasyon | Sınıf | Dil | Durum | Brifing |
+|-----------|-------|-----|-------|---------|
+| [**AlperFirmware**](https://github.com/YasuoBey32/AlperFirmware) | `WIFI/BLE` | C | 🟢 aktif | ESP32 ailesi için WiFi/BLE güvenlik firmware'i. Tek kod tabanı, 25 desteklenen cihaz. Yalnızca lab/yetkili kullanım. |
+| [**Alpergeddon**](https://github.com/YasuoBey32/alpergeddon) | `WIRELESS` | Shell | 🟢 aktif | airgeddon tabanlı, Türkçe kablosuz ağ güvenlik denetim aracı. GPLv3. |
+| [**ALPER**](https://github.com/YasuoBey32/alper) | `OSINT` | TypeScript | 🟢 aktif | Gerçek zamanlı küresel istihbarat paneli: canlı uçaklar, radar, hava radarı, 17.000+ CCTV. |
+| [**Alper Haber**](https://github.com/YasuoBey32/alper-haber) | `INTEL` | Python | 🟢 otomatik | Türkiye ve dünyadan son dakika haber akışı, kendi kendine güncellenir. |
+| [**Alper AI Server**](https://github.com/YasuoBey32/alper-ai-server) | `AI` | Python | 🟢 aktif | Sıfırdan eğitilmiş yerli Türkçe dil modeli. FastAPI + SSE akış, 3. taraf model yok. |
+| [**Alper AI Apps**](https://github.com/YasuoBey32/alper-apps) | `AI` | — | 🟢 yayında | Alper AI uygulamaları, indirmeler ve güncellemeler. |
+| [**OpenCV Dersleri**](https://github.com/YasuoBey32/OpenCV-Bilgisayarli-Goru-Dersleri) | `VISION` | Python | 🟡 arşiv | Kamera, ROI, filigran, video kaydı, yüz algılama ve renk takibi. |
+| [**yusufalper.com.tr**](https://github.com/YasuoBey32/yusufalper.github.io) | `C2/WEB` | HTML | 🟢 yayında | Kişisel üs: siber güvenlik, RF Ar-Ge, projeler, blog ve sertifikalar. |
+
+**📡 RF Laboratuvarı** · ESP32-S3 + CC1101 Sub-GHz analiz platformu · ESP32-S3 USB dongle güvenlik aracı · 2.4 GHz 16 elemanlı Yagi anten → [yusufalper.com.tr/projeler](https://www.yusufalper.com.tr/projeler)
 
 ## 📊 Telemetri
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YasuoBey32&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00FF9C&icon_color=00FF9C&text_color=c9d1d9&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YasuoBey32&layout=compact&hide_border=true&bg_color=0d1117&title_color=00FF9C&text_color=c9d1d9" />
+  <img height="200" src="https://raw.githubusercontent.com/YasuoBey32/YasuoBey32/output/telemetri.svg" alt="telemetri" />
+  <img height="200" src="https://raw.githubusercontent.com/YasuoBey32/YasuoBey32/output/diller.svg" alt="diller" />
   <br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YasuoBey32&bg_color=0d1117&color=00FF9C&line=00FF9C&point=FF1744&area=true&hide_border=true" width="95%" />
+  <img src="https://raw.githubusercontent.com/YasuoBey32/YasuoBey32/output/aktivite.svg" alt="aktivite" width="95%" />
 </div>
 
 ## 🐍 Katkı haritası
@@ -96,20 +112,29 @@ motto:       "Zayıf noktayı saldırgandan önce bul."
   <img src="https://raw.githubusercontent.com/YasuoBey32/YasuoBey32/output/snake-dark.svg" alt="katkı yılanı" width="95%" />
 </div>
 
-## 🔐 Çalışma prensipleri
+## 🔐 Omertà Protokolü
 
-- **Yetki önce gelir:** her test yazılı izin ve net kapsamla yapılır.
-- **Metodoloji:** keşif → tarama → zafiyet analizi → doğrulama → raporlama.
-- **Sorumlu ifşa:** bulunan açıklar önce sahibine, çözüm önerisiyle bildirilir.
-- **İz bırakmamak profesyonelliktir:** test ortamı her zaman eski haline döndürülür.
+> Aile kuralları yazılı değildir; ama çiğnenmez.
 
-## 📝 Son yazılar
+```diff
++ [I]   Yetki önce gelir. Yazılı izin ve net kapsam olmadan tek paket bile gönderilmez.
++ [II]  Metodoloji kutsaldır: keşif → tarama → zafiyet analizi → doğrulama → raporlama.
++ [III] Sessizlik yemini: bulunan açık önce ve yalnızca sahibine, çözümüyle birlikte bildirilir.
++ [IV]  İz bırakılmaz. Test ortamı her zaman bulunduğu gibi teslim edilir.
+- [!]   İzinsiz hedef yok. İstisna yok.
+```
 
-- [Kali Linux ile Etik Sızma Testi: Görünmezlik, Disiplin ve Metodoloji](https://www.yusufalper.com.tr/blog/kali-linux-ile-etik-sizma-testi-metodolojisi)
-- [Silikon ve Frekans: ESP32-S3 ve CC1101 ile Sub-GHz Dünyası](https://www.yusufalper.com.tr/blog/sub-ghz-rf-dunyasi-esp32-s3-ve-cc1101)
-- [Python, Java, Kotlin ve Ötesi: Dokuz Dilde Bir Yazılım Yolculuğu](https://www.yusufalper.com.tr/blog/python-java-kotlin-yazilim-yolculugu)
+## 📝 Saha notları
 
-## 📡 İletişim kanalı
+- `[blog]` [Kali Linux ile Etik Sızma Testi: Görünmezlik, Disiplin ve Metodoloji](https://www.yusufalper.com.tr/blog/kali-linux-ile-etik-sizma-testi-metodolojisi)
+- `[blog]` [Silikon ve Frekans: ESP32-S3 ve CC1101 ile Sub-GHz Dünyası](https://www.yusufalper.com.tr/blog/sub-ghz-rf-dunyasi-esp32-s3-ve-cc1101)
+- `[blog]` [Python, Java, Kotlin ve Ötesi: Dokuz Dilde Bir Yazılım Yolculuğu](https://www.yusufalper.com.tr/blog/python-java-kotlin-yazilim-yolculugu)
+
+## 📡 Güvenli kanal
+
+```bash
+root@alper:~# ./connect --secure
+```
 
 <p>
   <a href="https://www.yusufalper.com.tr"><img src="https://img.shields.io/badge/Web-yusufalper.com.tr-00FF9C?style=for-the-badge&logo=googlechrome&logoColor=black" /></a>
@@ -124,8 +149,11 @@ motto:       "Zayıf noktayı saldırgandan önce bul."
 
 ```
 [ ! ] Tüm çalışmalar yalnızca yetkili ve etik testler içindir.
+[ ✓ ] Bu dosya izlenmektedir. — session closed
 ```
 
 <i>"Görünmeyeni gör, frekansı oku, sistemi saldırgandan önce anla."</i>
+
+<br/><sub>ALPER · 2017 — ∞</sub>
 
 </div>
