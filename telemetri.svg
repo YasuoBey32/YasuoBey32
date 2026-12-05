@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="249" viewBox="0 0 440 249" role="img">
+<title>telemetri.sh</title>
+<style>
+ text{font-family:'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace;}
+ .t{fill:#c9d1d9;font-size:13px} .g{fill:#00FF9C;font-size:13px} .d{fill:#5c6b63;font-size:12px}
+ .r{fill:#FF1744;font-size:13px} .h{fill:#00FF9C;font-size:14px;font-weight:700}
+ .cur{animation:b 1s steps(1) infinite} @keyframes b{50%{opacity:0}}
+ .fade{animation:f .5s ease backwards} @keyframes f{from{opacity:0}to{opacity:1}}
+</style>
+<rect x="0.5" y="0.5" width="439" height="248" rx="8" fill="#0d1117" stroke="#1f2a24"/>
+<rect x="0.5" y="0.5" width="439" height="26" rx="8" fill="#010409"/>
+<rect x="0.5" y="18" width="439" height="9" fill="#010409"/>
+<circle cx="16" cy="14" r="5" fill="#FF1744"/><circle cx="32" cy="14" r="5" fill="#FFB300"/><circle cx="48" cy="14" r="5" fill="#00FF9C"/>
+<text x="220.0" y="18" text-anchor="middle" class="d">telemetri.sh</text>
+<text x="18" y="48" class="g">root@alper:~# <tspan class="t">./telemetri --hedef YasuoBey32</tspan></text>
+<g class="fade" style="animation-delay:0.00s"><text x="18" y="70" class="g">[+]</text><text x="50" y="70" class="t">repos</text><text x="150" y="70" class="h">9</text><text x="422" y="70" text-anchor="end" class="d">// operasyon</text></g>
+<g class="fade" style="animation-delay:0.15s"><text x="18" y="91" class="g">[+]</text><text x="50" y="91" class="t">stars</text><text x="150" y="91" class="h">0</text><text x="422" y="91" text-anchor="end" class="d">// fork 0</text></g>
+<g class="fade" style="animation-delay:0.30s"><text x="18" y="112" class="g">[+]</text><text x="50" y="112" class="t">commits</text><text x="150" y="112" class="h">99</text><text x="422" y="112" text-anchor="end" class="d">// son 12 ay</text></g>
+<g class="fade" style="animation-delay:0.45s"><text x="18" y="133" class="g">[+]</text><text x="50" y="133" class="t">katkı</text><text x="150" y="133" class="h">108</text><text x="422" y="133" text-anchor="end" class="d">// son 12 ay</text></g>
+<g class="fade" style="animation-delay:0.60s"><text x="18" y="154" class="g">[+]</text><text x="50" y="154" class="t">seri</text><text x="150" y="154" class="h">6 gün</text><text x="422" y="154" text-anchor="end" class="d">// en uzun 6 gün</text></g>
+<g class="fade" style="animation-delay:0.75s"><text x="18" y="175" class="g">[+]</text><text x="50" y="175" class="t">pr/issue</text><text x="150" y="175" class="h">0/0</text><text x="422" y="175" text-anchor="end" class="d">// toplam</text></g>
+<g class="fade" style="animation-delay:0.90s"><text x="18" y="196" class="g">[+]</text><text x="50" y="196" class="t">followers</text><text x="150" y="196" class="h">2</text><text x="422" y="196" text-anchor="end" class="d">// takipçi</text></g>
+<text x="18" y="225" class="g">root@alper:~# <tspan class="g cur">█</tspan></text>
+</svg>
