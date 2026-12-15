@@ -181,7 +181,5 @@ root@alper:~# ./connect --secure
 <i>"Görünmeyeni gör, frekansı oku, sistemi saldırgandan önce anla."</i>
 
 <br/><sub>ALPER · 2017 — ∞</sub>
-<br/><br/>
-<img src="https://komarev.com/ghpvc/?username=YasuoBey32&style=flat-square&color=00FF9C&label=bu%20dosyay%C4%B1%20a%C3%A7an%20operat%C3%B6r" alt="sayaç" />
 
 </div>
