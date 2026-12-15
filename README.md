@@ -5,6 +5,12 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=00FF9C&center=true&vCenter=true&width=700&lines=%5B*%5D+Hedef+kapsam%C4%B1+do%C4%9Fruland%C4%B1...;%5B*%5D+Ke%C5%9Fif+%E2%86%92+tarama+%E2%86%92+zafiyet+analizi...;%5B%2B%5D+Bulgu+raporland%C4%B1.+Sistem+g%C3%BCvende.;%5B!%5D+Yaln%C4%B1zca+yetkili+operasyonlar." alt="typing" />
 
 <p>
+  <img src="https://komarev.com/ghpvc/?username=YasuoBey32&style=for-the-badge&color=00FF9C&label=PROF%C4%B0L%20Z%C4%B0YARET%C4%B0&abbreviated=false" alt="profil ziyaretçi sayacı" />
+  <img src="https://img.shields.io/github/followers/YasuoBey32?style=for-the-badge&logo=github&label=TAK%C4%B0P%C3%87%C4%B0&color=030405&labelColor=00FF9C&logoColor=030405" alt="takipçi" />
+  <img src="https://img.shields.io/badge/A%C3%87IK_KAYNAK_PROJE-19-030405?style=for-the-badge&labelColor=00FF9C" alt="proje sayısı" />
+</p>
+
+<p>
   <img src="https://img.shields.io/badge/OPERATOR-ONLINE-00FF9C?style=for-the-badge&labelColor=030405" />
   <img src="https://img.shields.io/badge/Kali_Linux-030405?style=for-the-badge&logo=kalilinux&logoColor=557C94" />
   <img src="https://img.shields.io/badge/Pentest-Authorized_Only-FF1744?style=for-the-badge&logo=hackthebox&logoColor=white&labelColor=030405" />
@@ -78,6 +84,24 @@ yetki:        authorized-ops-only
   <img src="https://img.shields.io/badge/SQL-0d1117?style=flat-square&logo=mysql&logoColor=4479A1" />
 </p>
 
+## 🛡️ Savunma Hattı — Alper Güvenlik Ailesi
+
+```bash
+root@alper:~# ls /defense/ | wc -l   # 7 araç · ~45.000 satır · sıfır bağımlılık
+```
+
+> Hepsi saf Python, Türkçe, Termux & Kali uyumlu, CI testli, MIT lisanslı. Her bulgu şiddet derecesi ve çözüm önerisiyle gelir; sonuç **AA–FF güvenlik karnesi**.
+
+| Araç | Görev | Öne çıkan | Durum |
+|------|-------|-----------|-------|
+| [**AlperX**](https://github.com/YasuoBey32/AlperX) | `ÇAKI` | Dolandırıcı link dedektifi (USOM + OpenPhish), QR analizi, CVE eşleştirme, Telegram botu | ![](https://img.shields.io/github/v/release/YasuoBey32/AlperX?style=flat-square&color=00FF9C&label=) |
+| [**AlperGizli**](https://github.com/YasuoBey32/AlperGizli) | `SECRETS` | 231 kural, git geçmişinde silinmiş anahtar avı, pre-commit, SARIF, 129 iptal rehberi | ![](https://img.shields.io/github/v/release/YasuoBey32/AlperGizli?style=flat-square&color=00FF9C&label=) |
+| [**AlperBekci**](https://github.com/YasuoBey32/AlperBekci) | `HIDS/SOC` | 215 imza, SSH/web log analizi, dosya bütünlüğü, kalıcılık avı, nöbet kipi | ![](https://img.shields.io/github/v/release/YasuoBey32/AlperBekci?style=flat-square&color=00FF9C&label=) |
+| [**AlperKVKK**](https://github.com/YasuoBey32/AlperKVKK) | `UYUM` | KVKK + GDPR denetçisi: çerez, izleyici, onay bandı, yasal metin, TLS | ![](https://img.shields.io/github/v/release/YasuoBey32/AlperKVKK?style=flat-square&color=00FF9C&label=) |
+| [**AlperRadar**](https://github.com/YasuoBey32/AlperRadar) | `AĞ` | Wi-Fi'ına kim bağlı? 59.042 OUI, modem panel denetimi, DNS hijack/ARP/UPnP | ![](https://img.shields.io/github/v/release/YasuoBey32/AlperRadar?style=flat-square&color=00FF9C&label=) |
+| [**AlperDroid**](https://github.com/YasuoBey32/AlperDroid) | `MOBİL` | APK analizi: 132 stalkerware ailesi, 432 izleyici, bankacılık trojanı tespiti | ![](https://img.shields.io/github/v/release/YasuoBey32/AlperDroid?style=flat-square&color=00FF9C&label=) |
+| [**AlperSec**](https://github.com/YasuoBey32/AlperSec) | `AI` | Yapay zekalı hepsi bir arada araç: tarama, OSINT, Gemini asistanı, CTF | 🟢 aktif |
+
 ## 🛰️ Operasyonlar
 
 ```bash
@@ -92,6 +116,8 @@ root@alper:~# ls -la /ops/ --sort=priority
 | [**Alper Haber**](https://github.com/YasuoBey32/alper-haber) | `INTEL` | Python | 🟢 otomatik | Türkiye ve dünyadan son dakika haber akışı, kendi kendine güncellenir. |
 | [**Alper AI Server**](https://github.com/YasuoBey32/alper-ai-server) | `AI` | Python | 🟢 aktif | Sıfırdan eğitilmiş yerli Türkçe dil modeli. FastAPI + SSE akış, 3. taraf model yok. |
 | [**Alper AI Apps**](https://github.com/YasuoBey32/alper-apps) | `AI` | — | 🟢 yayında | Alper AI uygulamaları, indirmeler ve güncellemeler. |
+| [**Security Tools**](https://github.com/YasuoBey32/alper-security-tools) | `TOOLKIT` | Python | 🟢 aktif | 7 araçlık saf Python siber güvenlik cephaneliği, eğitim ve savunma amaçlı. |
+| [**FingerMouse**](https://github.com/YasuoBey32/Alper-FingerMouse) | `HCI` | Python | 🟢 aktif | El hareketiyle bilgisayar ve telefon kontrolü (Android AirTouch). |
 | [**OpenCV Dersleri**](https://github.com/YasuoBey32/OpenCV-Bilgisayarli-Goru-Dersleri) | `VISION` | Python | 🟡 arşiv | Kamera, ROI, filigran, video kaydı, yüz algılama ve renk takibi. |
 | [**yusufalper.com.tr**](https://github.com/YasuoBey32/yusufalper.github.io) | `C2/WEB` | HTML | 🟢 yayında | Kişisel üs: siber güvenlik, RF Ar-Ge, projeler, blog ve sertifikalar. |
 
@@ -155,5 +181,7 @@ root@alper:~# ./connect --secure
 <i>"Görünmeyeni gör, frekansı oku, sistemi saldırgandan önce anla."</i>
 
 <br/><sub>ALPER · 2017 — ∞</sub>
+<br/><br/>
+<img src="https://komarev.com/ghpvc/?username=YasuoBey32&style=flat-square&color=00FF9C&label=bu%20dosyay%C4%B1%20a%C3%A7an%20operat%C3%B6r" alt="sayaç" />
 
 </div>
