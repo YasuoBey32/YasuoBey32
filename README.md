@@ -40,7 +40,7 @@ uzmanlik:
   - rf_lab:              ESP32-S3 + CC1101 Sub-GHz · yönlü anten tasarımı
   - embedded:            gömülü yazılım · özel firmware
 egitim:       Afyon Kocatepe Üniv. · Uluslararası Ticaret ve Finansman
-sertifika:    30 resmi sertifika (e-Devlet doğrulamalı)
+sertifika:    36 resmi sertifika (e-Devlet doğrulamalı) → yusufalper.com.tr/sertifikalar
 dil:          [tr: native, en: B1]
 yetki:        authorized-ops-only
 ```
@@ -122,6 +122,21 @@ root@alper:~# ls -la /ops/ --sort=priority
 | [**yusufalper.com.tr**](https://github.com/YasuoBey32/yusufalper.github.io) | `C2/WEB` | HTML | 🟢 yayında | Kişisel üs: siber güvenlik, RF Ar-Ge, projeler, blog ve sertifikalar. |
 
 **📡 RF Laboratuvarı** · ESP32-S3 + CC1101 Sub-GHz analiz platformu · ESP32-S3 USB dongle güvenlik aracı · 2.4 GHz 16 elemanlı Yagi anten → [yusufalper.com.tr/projeler](https://www.yusufalper.com.tr/projeler)
+
+## 🎖️ Sertifikalar
+
+```bash
+root@alper:~# ls /certs/ | wc -l   # 36 · MEB HBÖ & Halk Eğitimi · e-Devlet barkodlu
+```
+
+| Alan | Öne çıkanlar |
+|------|--------------|
+| `YAZILIM` | Nesneye Dayalı Programlama – Python · Arduino Programlama · Robot Uygulamaları · Bilgisayar İşletmenliği · Dijital Becerilerin Geliştirilmesi |
+| `HAVACILIK` | İHA-1 ve İHA-0 Pilotluk Lisansı (Sportif/Amatör) · Model Uçak Yapımı |
+| `DİL` | İngilizce A1 · A2 · B1 · Diksiyon |
+| `KARİYER` | Proje Hazırlama Teknikleri (Temel/Orta/İleri) · İş Sağlığı ve Güvenliği · Meslek Etiği · İş Bulma ve Mülakat Teknikleri · Erasmus+ Europass CV |
+
+Tam liste: [yusufalper.com.tr/sertifikalar](https://yusufalper.com.tr/sertifikalar)
 
 ## 📊 Telemetri
 
