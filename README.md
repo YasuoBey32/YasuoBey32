@@ -152,6 +152,9 @@ root@alper:~# ls -la /ops/ --sort=priority
 
 ## 📝 Saha notları
 
+- `[yazı]` [Kod, Frekans ve Finans: Siber Güvenlik Kariyer Yol Haritam](https://github.com/YasuoBey32/yazilar/blob/main/kod-frekans-ve-finans-kariyer-yol-haritasi.md)
+- `[yazı]` [Küçük İşletmeler İçin Siber Güvenlik: Esnafın En Sık Gözden Kaçırdığı 10 Açık](https://github.com/YasuoBey32/yazilar/blob/main/kucuk-isletmeler-icin-siber-guvenlik-10-acik.md)
+- `[yazı]` [Siber Risk Bir Finansal Risktir](https://github.com/YasuoBey32/yazilar/blob/main/siber-risk-bir-finansal-risktir.md)
 - `[blog]` [Kali Linux ile Etik Sızma Testi: Görünmezlik, Disiplin ve Metodoloji](https://www.yusufalper.com.tr/blog/kali-linux-ile-etik-sizma-testi-metodolojisi)
 - `[blog]` [Silikon ve Frekans: ESP32-S3 ve CC1101 ile Sub-GHz Dünyası](https://www.yusufalper.com.tr/blog/sub-ghz-rf-dunyasi-esp32-s3-ve-cc1101)
 - `[blog]` [Python, Java, Kotlin ve Ötesi: Dokuz Dilde Bir Yazılım Yolculuğu](https://www.yusufalper.com.tr/blog/python-java-kotlin-yazilim-yolculugu)
