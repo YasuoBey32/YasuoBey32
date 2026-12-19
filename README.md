@@ -123,6 +123,17 @@ root@alper:~# ls -la /ops/ --sort=priority
 
 **📡 RF Laboratuvarı** · ESP32-S3 + CC1101 Sub-GHz analiz platformu · ESP32-S3 USB dongle güvenlik aracı · 2.4 GHz 16 elemanlı Yagi anten → [yusufalper.com.tr/projeler](https://www.yusufalper.com.tr/projeler)
 
+## 📰 Basında
+
+| Yayın | Haber | Tarih |
+|---|---|---|
+| Gazete Vatan | [19 yaşında, Afyon'da geliştirdi: Cebe sığıyor, güvenlik açıklarını tespit ediyor](https://www.gazetevatan.com/galeri/19-yasinda-afyonda-gelistirdi-cebe-sigiyor-guvenlik-aciklarini-tespit-ediyor-2477629) | 17.12.2026 |
+| Kocatepe Gazetesi | [Afyon'da 19 Yaşındaki Etik Hacker Geliştirdi! Cebe Sığıyor, Görünmeyeni Ortaya Çıkarıyor](https://www.kocatepegazetesi.com/afyon-da-19-yasindaki-etik-hacker-gelistirdi-cebe-sigiyor-gorunmeyeni-ortaya-cikariyor/414685/) | 17.12.2026 |
+| Afyon Ana Haber | [Cebe Sığan Siber Güvenlik Cihazı Geliştirdi](https://www.afyonanahaber.com.tr/gundem/afyonda-universite-ogrencisinden-buyuk-basari-cebe-sigan-siber-guvenlik-cihazi-gelistirdi/407172) | 17.12.2026 |
+| Afyon Basın | [AKÜ Öğrencisinden Dikkat Çeken Siber Güvenlik Projesi](https://afyonbasin.com/akulu-ogrenciden-siber-guvenlik-projesi) | 17.12.2026 |
+| Afyon Kent Haber | [Cebe sığan cihazla görünmeyeni gösterdi](https://www.afyonkenthaber.com/afyonkarahisarli-19-yasindaki-ogrenciden-dikkat-ceken-icat-cebe-sigan-cihazla-gorunmeyeni-gosterdi/101800/) | 17.12.2026 |
+| Zirve Haber Ajansı | [Afyon'da 19 Yaşındaki Etik Hacker Geliştirdi](https://zha.com.tr/haber/afyonda-19-yasindaki-etik-hacker-gelistirdi-cebe-sigiyor-gorunmeyeni-ortaya-cikariyor) | 17.12.2026 |
+
 ## 🎖️ Sertifikalar
 
 ```bash
