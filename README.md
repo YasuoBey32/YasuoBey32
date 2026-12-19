@@ -187,6 +187,8 @@ root@alper:~# ./connect --secure
   <a href="https://www.linkedin.com/in/yusuf-alper-810a90212"><img src="https://img.shields.io/badge/LinkedIn-Yusuf_Alper-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://www.youtube.com/@yusufalpertr"><img src="https://img.shields.io/badge/YouTube-@yusufalpertr-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
   <a href="https://medium.com/@yusufalpertr"><img src="https://img.shields.io/badge/Medium-@yusufalpertr-000000?style=for-the-badge&logo=medium&logoColor=white" /></a>
+  <a href="https://yusufalpertr.substack.com/"><img src="https://img.shields.io/badge/Substack-yusufalpertr-FF6719?style=for-the-badge&logo=substack&logoColor=white" /></a>
+  <a href="https://yusufalpertr.blogspot.com/"><img src="https://img.shields.io/badge/Blogger-yusufalpertr-FF5722?style=for-the-badge&logo=blogger&logoColor=white" /></a>
   <a href="https://hackaday.io/yusufalper"><img src="https://img.shields.io/badge/Hackaday.io-yusufalper-1A1A1A?style=for-the-badge&logo=hackaday&logoColor=white" /></a>
   <a href="https://haber.yusufalper.com.tr"><img src="https://img.shields.io/badge/Alper_Haber-haber.yusufalper.com.tr-E30613?style=for-the-badge&logo=rss&logoColor=white" /></a>
   <a href="mailto:yusuf571tr@gmail.com"><img src="https://img.shields.io/badge/E--posta-yusuf571tr@gmail.com-111111?style=for-the-badge&logo=gmail&logoColor=white" /></a>
