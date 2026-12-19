@@ -145,6 +145,7 @@ root@alper:~# ls /certs/ | wc -l   # 36 · MEB HBÖ & Halk Eğitimi · e-Devlet 
 | `YAZILIM` | Nesneye Dayalı Programlama – Python · Arduino Programlama · Robot Uygulamaları · Bilgisayar İşletmenliği · Dijital Becerilerin Geliştirilmesi |
 | `HAVACILIK` | İHA-1 ve İHA-0 Pilotluk Lisansı (Sportif/Amatör) · Model Uçak Yapımı |
 | `DİL` | İngilizce A1 · A2 · B1 · Diksiyon |
+| `YAPAY ZEKÂ` | [AI For Tomorrow Zirvesi – Katılım Sertifikası](https://globallycheck.com/Verified/OutCome?cn=AFT90BACA7E) · TalentCoders · 18.12.2026 |
 | `KARİYER` | Proje Hazırlama Teknikleri (Temel/Orta/İleri) · İş Sağlığı ve Güvenliği · Meslek Etiği · İş Bulma ve Mülakat Teknikleri · Erasmus+ Europass CV |
 
 Tam liste: [yusufalper.com.tr/sertifikalar](https://yusufalper.com.tr/sertifikalar)
