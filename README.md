@@ -132,6 +132,7 @@ root@alper:~# ls -la /ops/ --sort=priority
 | Afyon Ana Haber | [Cebe Sığan Siber Güvenlik Cihazı Geliştirdi](https://www.afyonanahaber.com.tr/gundem/afyonda-universite-ogrencisinden-buyuk-basari-cebe-sigan-siber-guvenlik-cihazi-gelistirdi/407172) | 17.12.2026 |
 | Afyon Basın | [AKÜ Öğrencisinden Dikkat Çeken Siber Güvenlik Projesi](https://afyonbasin.com/akulu-ogrenciden-siber-guvenlik-projesi) | 17.12.2026 |
 | Afyon Kent Haber | [Cebe sığan cihazla görünmeyeni gösterdi](https://www.afyonkenthaber.com/afyonkarahisarli-19-yasindaki-ogrenciden-dikkat-ceken-icat-cebe-sigan-cihazla-gorunmeyeni-gosterdi/101800/) | 17.12.2026 |
+| Afyon En Son Haber | [Cebe sığan kablosuz sinyal tarayıcısı geliştirdi](https://www.afyonensonhaber.com/afyonda-okuyan-19-yasindaki-gencten-dikkat-ceken-bulus-cebe-sigan-kablosuz-sinyal-tarayicisi-gelistirdi/7208) · [Instagram](https://www.instagram.com/p/DhDx6P3Ciql/) | 17.12.2026 |
 | Zirve Haber Ajansı | [Afyon'da 19 Yaşındaki Etik Hacker Geliştirdi](https://zha.com.tr/haber/afyonda-19-yasindaki-etik-hacker-gelistirdi-cebe-sigiyor-gorunmeyeni-ortaya-cikariyor) | 17.12.2026 |
 
 ## 🎖️ Sertifikalar
@@ -182,6 +183,9 @@ Tam liste: [yusufalper.com.tr/sertifikalar](https://yusufalper.com.tr/sertifikal
 - `[yazı]` [Kod, Frekans ve Finans: Siber Güvenlik Kariyer Yol Haritam](https://github.com/YasuoBey32/yazilar/blob/main/kod-frekans-ve-finans-kariyer-yol-haritasi.md)
 - `[yazı]` [Küçük İşletmeler İçin Siber Güvenlik: Esnafın En Sık Gözden Kaçırdığı 10 Açık](https://github.com/YasuoBey32/yazilar/blob/main/kucuk-isletmeler-icin-siber-guvenlik-10-acik.md)
 - `[yazı]` [Siber Risk Bir Finansal Risktir](https://github.com/YasuoBey32/yazilar/blob/main/siber-risk-bir-finansal-risktir.md)
+- `[yazı]` [Yapay Zekâ Çağında Ticaret](https://github.com/YasuoBey32/yazilar/blob/main/04-yapay-zeka-caginda-ticaret.md)
+- `[yazı]` [Gazete Vatan'da: Cebe Sığan RF Güvenlik Analiz Cihazım Haber Oldu](https://github.com/YasuoBey32/yazilar/blob/main/05-basinda-gazete-vatan.md)
+- `[yazı]` [Afyon En Son Haber'de: Cebe Sığan Kablosuz Sinyal Tarayıcısı](https://github.com/YasuoBey32/yazilar/blob/main/06-basinda-afyon-en-son-haber.md)
 - `[blog]` [Kali Linux ile Etik Sızma Testi: Görünmezlik, Disiplin ve Metodoloji](https://www.yusufalper.com.tr/blog/kali-linux-ile-etik-sizma-testi-metodolojisi)
 - `[blog]` [Silikon ve Frekans: ESP32-S3 ve CC1101 ile Sub-GHz Dünyası](https://www.yusufalper.com.tr/blog/sub-ghz-rf-dunyasi-esp32-s3-ve-cc1101)
 - `[blog]` [Python, Java, Kotlin ve Ötesi: Dokuz Dilde Bir Yazılım Yolculuğu](https://www.yusufalper.com.tr/blog/python-java-kotlin-yazilim-yolculugu)
