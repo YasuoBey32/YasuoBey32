@@ -44,6 +44,7 @@ sertifika:    36 resmi sertifika (e-Devlet doğrulamalı) → yusufalper.com.tr/
 online_cert:
   - Kaggle · Intro to Machine Learning (2026-12)
   - Claude Academy · Claude Code in Action (2026-12)
+  - Hugging Face · Fundamentals of Agents (2026-12)
 dil:          [tr: native, en: B1]
 yetki:        authorized-ops-only
 ```
