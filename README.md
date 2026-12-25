@@ -41,6 +41,9 @@ uzmanlik:
   - embedded:            gömülü yazılım · özel firmware
 egitim:       Afyon Kocatepe Üniv. · Uluslararası Ticaret ve Finansman
 sertifika:    36 resmi sertifika (e-Devlet doğrulamalı) → yusufalper.com.tr/sertifikalar
+online_cert:
+  - Kaggle · Intro to Machine Learning (2026-12)
+  - Claude Academy · Claude Code in Action (2026-12)
 dil:          [tr: native, en: B1]
 yetki:        authorized-ops-only
 ```
