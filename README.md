@@ -202,7 +202,6 @@ root@alper:~# ./connect --secure
 
 <p>
   <a href="https://www.yusufalper.com.tr"><img src="https://img.shields.io/badge/Web-yusufalper.com.tr-00FF9C?style=for-the-badge&logo=googlechrome&logoColor=black" /></a>
-  <a href="https://t.me/yyusufalp32"><img src="https://img.shields.io/badge/Telegram-@yyusufalp32-229ED9?style=for-the-badge&logo=telegram&logoColor=white" /></a>
   <a href="https://instagram.com/yyusufalp32"><img src="https://img.shields.io/badge/Instagram-@yyusufalp32-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/yusuf-alper-810a90212"><img src="https://img.shields.io/badge/LinkedIn-Yusuf_Alper-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://www.youtube.com/@yusufalpertr"><img src="https://img.shields.io/badge/YouTube-@yusufalpertr-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
